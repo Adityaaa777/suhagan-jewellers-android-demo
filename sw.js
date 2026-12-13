@@ -1,4 +1,4 @@
-const CACHE = 'suhagan-android-v2';
+const CACHE = 'suhagan-android-v3';
 const ASSETS = [
   './',
   './index.html',
