@@ -1,9 +1,11 @@
-const CACHE = 'suhagan-android-v3';
+const CACHE = 'suhagan-android-v4';
 const ASSETS = [
   './',
   './index.html',
   './styles.css',
   './favicon.svg',
+  './logo.png',
+  './logo-mark.png',
   './icon-192.png',
   './icon-512.png',
   './manifest.webmanifest',

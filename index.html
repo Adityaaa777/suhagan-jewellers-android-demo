@@ -8,7 +8,7 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <link rel="manifest" href="./manifest.webmanifest" />
-    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="./logo-mark.png" type="image/png" />
     <link rel="apple-touch-icon" href="./icon-192.png" />
     <title>Suhagan Jewellers</title>
     <link rel="stylesheet" href="./vendor/fonts.css" />
@@ -18,17 +18,10 @@
     <div id="root">
       <div class="shell">
         <aside class="sidebar" id="sidebar">
-          <div class="brand">
-            <div class="brand-mark">
-              <svg width="18" height="18" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true">
-                <path d="M16 5l8 9-8 13-8-13z" />
-                <path d="M8 14h16" />
-              </svg>
-            </div>
-            <div>
-              <div class="brand-name" id="brand-name">Suhagan Jewellers</div>
-              <div class="brand-sub" id="brand-sub">Bullion &amp; Creditor Ledger</div>
-            </div>
+          <div class="brand brand-logo">
+            <img src="./logo.png" alt="Suhagan Jewellers" class="brand-img" />
+            <div class="brand-name visually-hidden" id="brand-name">Suhagan Jewellers</div>
+            <div class="brand-sub" id="brand-sub">Bullion &amp; Creditor Ledger</div>
           </div>
           <div id="sidebar-nav"></div>
           <div class="sidebar-foot">
@@ -42,6 +35,7 @@
         <div class="main">
           <header class="topbar">
             <button type="button" class="btn ghost icon-btn menu-btn" id="menu-btn" aria-label="Open menu"></button>
+            <img src="./logo-mark.png" alt="" class="topbar-logo" aria-hidden="true" />
             <div class="topbar-title"><span id="top-biz">Suhagan Jewellers</span><span class="muted" style="font-weight: 400" id="top-page"> / Dashboard</span></div>
             <div class="topbar-spacer"></div>
             <div class="topbar-date">
@@ -66,7 +60,8 @@
         <div class="bottom-sheet">
           <div class="sheet-handle"></div>
           <div class="sheet-head">
-            <div>
+            <img src="./logo-mark.png" alt="" class="sheet-logo" aria-hidden="true" />
+            <div style="flex:1">
               <div style="font-family:var(--font-brand);font-size:20px;font-weight:600;line-height:1.1" id="sheet-biz">Suhagan Jewellers</div>
               <div class="small muted" id="sheet-sub">Bullion &amp; Creditor Ledger</div>
             </div>
